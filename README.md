@@ -1,4 +1,4 @@
-# IDVE — Cloud-Based Identity Verification & Access Management
+# IDVE —  Identity Verification & Access Management
 
 IDVE is a secure, cloud-ready Identity Verification and Access Management platform designed to manage user authentication, identity verification, role-based access control, document verification, and administrative security workflows.
 
